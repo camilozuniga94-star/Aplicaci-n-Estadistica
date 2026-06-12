@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analizador Estadístico Interactivo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <h1>Analizador Estadístico Interactivo</h1>
+    <p>Aplicación web para calcular medidas estadísticas básicas</p>
+  </header>
+
+  <main class="contenedor">
+
+    <section class="tarjeta introduccion">
+      <h2>Estadística Aplicada</h2>
+      <p>
+        Ingresa un conjunto de datos numéricos separados por comas.
+        La aplicación calculará automáticamente medidas como media,
+        mediana, moda, rango, varianza y desviación estándar.
+      </p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Ingreso de datos</h2>
+
+      <label for="datos">Escribe los datos:</label>
+      <textarea 
+        id="datos" 
+        placeholder="Ejemplo: 3.5, 4.0, 2.8, 5.0, 3.9, 4.2">
+      </textarea>
+
+      <div class="botones">
+        <button id="btnCalcular">Analizar datos</button>
+        <button id="btnEjemplo" class="secundario">Cargar ejemplo</button>
+        <button id="btnLimpiar" class="limpiar">Limpiar</button>
+      </div>
+
+      <p id="mensaje" class="mensaje"></p>
+    </section>
+
+    <section class="tarjeta resultados">
+      <h2>Resultados estadísticos</h2>
+
+      <div class="grid-resultados">
+        <div class="resultado">
+          <h3>Cantidad de datos</h3>
+          <p id="cantidad">-</p>
+        </div>
+
+        <div class="resultado">
+          <h3>Media</h3>
+          <p id="media">-</p>
+        </div>
+
+        <div class="resultado">
+          <h3>Mediana</h3>
+          <p id="mediana">-</p>
+        </div>
+
+        <div class="resultado">
+          <h3>Moda</h3>
+          <p id="moda">-</p>
+        </div>
+
+        <div class="resultado">
+          <h3>Mínimo</h3>
+          <p id="minimo">-</p>
+        </div>
+
+        <div class="resultado">
+          <h3>Máximo</h3>
+          <p id="maximo">-</p>
+        </div>
+
+        <div class="resultado">
+          <h3>Rango</h3>
+          <p id="rango">-</p>
+        </div>
+
+        <div class="resultado">
+          <h3>Varianza</h3>
+          <p id="varianza">-</p>
+        </div>
+
+        <div class="resultado">
+          <h3>Desviación estándar</h3>
+          <p id="desviacion">-</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Interpretación</h2>
+      <p id="interpretacion">
+        Aquí aparecerá una interpretación general del comportamiento de los datos.
+      </p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Gráfico de datos</h2>
+      <p class="nota">
+        El siguiente gráfico muestra los datos ordenados de menor a mayor.
+      </p>
+      <div id="grafico" class="grafico"></div>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Tabla de datos ordenados</h2>
+      <div class="tabla-contenedor">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Dato</th>
+              <th>Desviación respecto a la media</th>
+            </tr>
+          </thead>
+          <tbody id="tablaDatos">
+            <tr>
+              <td colspan="3">No hay datos analizados todavía.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Proyecto desarrollado con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
